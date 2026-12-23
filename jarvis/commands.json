@@ -109,6 +109,141 @@
         "path": "Baseball Bags/Baseball-Bags-F795-Pics.zip",
         "dest_path": "Baseball Bags/F&F-795"
       }
+    },
+    {
+      "id": "bags-duffel-01-folder",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Duffel Bags"
+      }
+    },
+    {
+      "id": "bags-duffel-02-download",
+      "tool": "download_file",
+      "args": {
+        "url": "https://muse.ai/files/1449865211545354/1517030733691447/v16342y09bqle0w49fk1orkk/Duffel-Bags-Pics.zip",
+        "zone": "alibaba",
+        "path": "Duffel Bags/Duffel-Bags-Pics.zip",
+        "sha256": "fb08302187ce5b426f203aa23eed7c8fe33825042212045608774d32e59f29fd"
+      }
+    },
+    {
+      "id": "bags-duffel-03-unzip",
+      "tool": "unzip_file",
+      "args": {
+        "zone": "alibaba",
+        "path": "Duffel Bags/Duffel-Bags-Pics.zip",
+        "dest_path": "Duffel Bags"
+      }
+    },
+    {
+      "id": "bags-gym-01-folder",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Gym Bags"
+      }
+    },
+    {
+      "id": "bags-gym-02-download",
+      "tool": "download_file",
+      "args": {
+        "url": "https://muse.ai/files/1449865211545354/1491336559056329/1r1nrw3zug1lfhbb32qyu1mo/Gym-Bags-Pics.zip",
+        "zone": "alibaba",
+        "path": "Gym Bags/Gym-Bags-Pics.zip",
+        "sha256": "967b5e5c2b77f1465d301b6bc00d440100e10edc317b2c4a17887bf71dbd6190"
+      }
+    },
+    {
+      "id": "bags-gym-03-unzip",
+      "tool": "unzip_file",
+      "args": {
+        "zone": "alibaba",
+        "path": "Gym Bags/Gym-Bags-Pics.zip",
+        "dest_path": "Gym Bags"
+      }
+    },
+    {
+      "id": "bags-basketball-01-folder",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Basketball Bags"
+      }
+    },
+    {
+      "id": "bags-basketball-02-download",
+      "tool": "download_file",
+      "args": {
+        "url": "https://muse.ai/files/1449865211545354/2055605332510650/5zphdft3kothnvoj2pqyghhw/Basketball-Bags-Pics.zip",
+        "zone": "alibaba",
+        "path": "Basketball Bags/Basketball-Bags-Pics.zip",
+        "sha256": "b1916dce8df6044a61c1f72628e05b242d031b6dc769eae8225277bbc4ff78a7"
+      }
+    },
+    {
+      "id": "bags-basketball-03-unzip",
+      "tool": "unzip_file",
+      "args": {
+        "zone": "alibaba",
+        "path": "Basketball Bags/Basketball-Bags-Pics.zip",
+        "dest_path": "Basketball Bags"
+      }
+    },
+    {
+      "id": "bags-snooker-01-folder",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Snooker Bags"
+      }
+    },
+    {
+      "id": "bags-snooker-02-download",
+      "tool": "download_file",
+      "args": {
+        "url": "https://muse.ai/files/1449865211545354/1488353280144375/e4wfxo8i2fq0nmv4qn1o7gep/Snooker-Bags-Pics.zip",
+        "zone": "alibaba",
+        "path": "Snooker Bags/Snooker-Bags-Pics.zip",
+        "sha256": "29bdb52b242b004919ea8ce0a3d231c51ac12496c47a59eeed72c537c63d68ad"
+      }
+    },
+    {
+      "id": "bags-snooker-03-unzip",
+      "tool": "unzip_file",
+      "args": {
+        "zone": "alibaba",
+        "path": "Snooker Bags/Snooker-Bags-Pics.zip",
+        "dest_path": "Snooker Bags"
+      }
+    },
+    {
+      "id": "bags-baseball-01-folder",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Baseball Bags"
+      }
+    },
+    {
+      "id": "bags-baseball-02-download",
+      "tool": "download_file",
+      "args": {
+        "url": "https://muse.ai/files/1449865211545354/1155160184078021/hzahdok04l59sssu98q3tyyk/Baseball-Bags-Pics.zip",
+        "zone": "alibaba",
+        "path": "Baseball Bags/Baseball-Bags-Pics.zip",
+        "sha256": "592486550b5aab49fe2710786eea00f484346beda4ad93640fa61030034858ce"
+      }
+    },
+    {
+      "id": "bags-baseball-03-unzip",
+      "tool": "unzip_file",
+      "args": {
+        "zone": "alibaba",
+        "path": "Baseball Bags/Baseball-Bags-Pics.zip",
+        "dest_path": "Baseball Bags"
+      }
     }
   ]
 }
