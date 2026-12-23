@@ -1,0 +1,68 @@
+{
+  "commands": [
+    {
+      "id": "folder-01",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Horse Riding Glvoes"
+      }
+    },
+    {
+      "id": "folder-02",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Long sleeve streetwear tshirts"
+      }
+    },
+    {
+      "id": "folder-03",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "oversized tshirts"
+      }
+    },
+    {
+      "id": "folder-04",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "PRODUCTS FOLDER"
+      }
+    },
+    {
+      "id": "folder-05",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Snooker Gloves"
+      }
+    },
+    {
+      "id": "folder-06",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Snooker-Gloves-Draft-Pics"
+      }
+    },
+    {
+      "id": "folder-07",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Women half zip sweatshirt"
+      }
+    },
+    {
+      "id": "folder-08",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Women Karate Uniform"
+      }
+    }
+  ]
+}
