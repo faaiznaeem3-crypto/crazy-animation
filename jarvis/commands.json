@@ -63,6 +63,33 @@
         "zone": "alibaba",
         "path": "Women Karate Uniform"
       }
+    },
+    {
+      "id": "baseball-01-folder",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Baseball Bags"
+      }
+    },
+    {
+      "id": "baseball-02-download",
+      "tool": "download_file",
+      "args": {
+        "url": "https://muse.ai/files/1449865211545354/1851534309259354/gsfx7caesz1axdj4duet0f79/Baseball-Bags-F795-Pics.zip",
+        "zone": "alibaba",
+        "path": "Baseball Bags/Baseball-Bags-F795-Pics.zip",
+        "sha256": "4fa2ffce7459c5a15705c5bb3d3649c4023561a1a1b455a6bb53535d9476160b"
+      }
+    },
+    {
+      "id": "baseball-03-unzip",
+      "tool": "unzip_file",
+      "args": {
+        "zone": "alibaba",
+        "path": "Baseball Bags/Baseball-Bags-F795-Pics.zip",
+        "dest": "Baseball Bags/F&F-795"
+      }
     }
   ]
 }
