@@ -88,7 +88,7 @@
       "args": {
         "zone": "alibaba",
         "path": "Baseball Bags/Baseball-Bags-F795-Pics.zip",
-        "dest": "Baseball Bags/F&F-795"
+        "dest_path": "Baseball Bags/F&F-795"
       }
     }
   ]
