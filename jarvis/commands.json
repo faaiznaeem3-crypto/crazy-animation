@@ -244,6 +244,33 @@
         "path": "Baseball Bags/Baseball-Bags-Pics.zip",
         "dest_path": "Baseball Bags"
       }
+    },
+    {
+      "id": "baseball-gloves-40-01-folder",
+      "tool": "make_folder",
+      "args": {
+        "zone": "alibaba",
+        "path": "Baseball Batting Gloves 40"
+      }
+    },
+    {
+      "id": "baseball-gloves-40-02-download",
+      "tool": "download_file",
+      "args": {
+        "url": "https://muse.ai/files/1449865211545354/1564600002391957/w0kj67u42794pg3xum7clmns/Baseball-40-Main-Pics.zip",
+        "zone": "alibaba",
+        "path": "Baseball Batting Gloves 40/Baseball-40-Main-Pics.zip",
+        "sha256": "8d13a4d2cf4f49d4b790ea830f8652560464c7d993adb74aebf62971b79c5c5d"
+      }
+    },
+    {
+      "id": "baseball-gloves-40-03-unzip",
+      "tool": "unzip_file",
+      "args": {
+        "zone": "alibaba",
+        "path": "Baseball Batting Gloves 40/Baseball-40-Main-Pics.zip",
+        "dest_path": "Baseball Batting Gloves 40"
+      }
     }
   ]
 }
